@@ -1,5 +1,5 @@
-## emme2021
-Materials for the pre-conference workshop on **time-series regression for short-term effects of environmental risk factors in the EMME** at the <a href="https://climatechange2021.org" target="_blank">2nd International Conference on Climate Change in the Eastern Mediterranean & Middle East</a>, 11-12 Oct 2021, Cyprus/online. 
+## iseeawp2026
+Materials for the pre-conference workshop on **Conducting Multicentre Studies in Environmental Epidemiology** at the <a href="https://www.isee-awpc2026.org/registration.html#workshop-info" target="_blank">International Society for Environmental Epidemiology – Asia and Western Pacific Chapter Conference 2026</a>, 13-16 Dec 2021, Bangkok/Thailand. 
 
 ---
 
