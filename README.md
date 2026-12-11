@@ -3,7 +3,7 @@ Materials for the pre-conference workshop on **Conducting Multicentre Studies in
 
 ---
 
-#### R scripts
+#### R script
 
 Includes the **dataset**, **R script** files and **R functions** to replicate the practical examples used in the slides.
    
