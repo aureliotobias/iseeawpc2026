@@ -1,8 +1,8 @@
 ### Slides
 
 * **Session 1: Designing, organizing, and implementing multicentre studies.** 
-* **Talk 1**. Mapping research opportunities on climate epidemiology in the region (Masahiro Hashizume)
-* **Talk 2**. Experience from multicounty studies: NCDs – From APHEA to MCC (Aurelio Tobias)
+*   **Talk 1**. Mapping research opportunities on climate epidemiology in the region (Masahiro Hashizume)
+  * **Talk 2**. Experience from multicounty studies: NCDs – From APHEA to MCC (Aurelio Tobias)
 * **Talk 3**. Enteric Diseases – ClimED (Paul)
 * **Talk 4**. Introducing the CARE–Asia collaboration (Lina Madaniyazi)
 
