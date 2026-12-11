@@ -7,6 +7,6 @@
     * **Talk 4**. Introducing the CARE–Asia collaboration (Lina Madaniyazi)
 
 * **Session 2: Statistical analysis, synthesis, and interpretation.** 
-** **Talk 5**. Data collection, quality assessment and management (Paul Chua)
-** **Talk 6**. First stage: Generating local estimates (Chris Ng)
-** **Talk 7**. Second stage: Generating country and regional estimates (Aurelio Tobias)
+    * **Talk 5**. Data collection, quality assessment and management (Paul Chua)
+    * **Talk 6**. First stage: Generating local estimates (Chris Ng)
+    * **Talk 7**. Second stage: Generating country and regional estimates (Aurelio Tobias)
