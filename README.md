@@ -12,3 +12,9 @@ Includes the **dataset**, **R script** files and **R functions** to replicate th
 #### slides
 
 Includes the set of **slides** for the workshop.
+
+---
+
+#### References
+
+Includes the supporting key **publications** for the workshop.
