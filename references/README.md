@@ -8,7 +8,6 @@
     * He et al. [Mortality and economic burden of non-optimal temperatures in the Western Pacific region: a multi-country time-series study](https://www.sciencedirect.com/science/article/pii/S2666606526002452). Lancet Reg Health West Pac 2026;77:102040.
 
 * **Session 2: Statistical analysis, synthesis, and interpretation.** 
-    * .
-    * .
-    * .
-    * .
+    * Friedenreich. [Methods for pooled analyses of epidemiologic studies](https://pubmed.ncbi.nlm.nih.gov/8347739/). Epidemiol 1993;4(4):295-302.
+    * Tobias et al. [The one-stage design for nationwide studies on temperature and health](https://iopscience.iop.org/article/10.1088/2752-5309/ae57c9/meta). Environ Res: Health 2026;4:031001.
+    * Sera et al. [Extended two-stage designs for environmental research](https://pubmed.ncbi.nlm.nih.gov/35436963/). Environ Health 2022;21(1):41.
