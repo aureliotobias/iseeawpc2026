@@ -15,6 +15,6 @@ Includes the set of **slides** for the workshop.
 
 ---
 
-#### [References](https://github.com/aureliotobias/iseeawpc2026/tree/main/references)
+#### [references](https://github.com/aureliotobias/iseeawpc2026/tree/main/references)
 
 Includes the supporting key **publications** for the workshop.
