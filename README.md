@@ -3,18 +3,18 @@ Materials for the pre-conference workshop on **Conducting Multicentre Studies in
 
 ---
 
-#### [code](./code/) 
+#### [code](https://github.com/aureliotobias/iseeawpc2026/tree/main/code) 
 
 Includes the **dataset**, **R script** file and **R functions** to replicate the practical examples.
    
 ---
 
-#### [slides](./slides/)
+#### [slides](https://github.com/aureliotobias/iseeawpc2026/tree/main/slides)
 
 Includes the set of **slides** for the workshop.
 
 ---
 
-#### [References](./references/)
+#### [References](https://github.com/aureliotobias/iseeawpc2026/tree/main/references)
 
 Includes the supporting key **publications** for the workshop.
