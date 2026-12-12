@@ -3,7 +3,9 @@ Materials for the pre-conference workshop on **Conducting Multicentre Studies in
 
 ---
 
-#### code. Includes the **dataset**, **R script** file and **R functions** to replicate the practical examples.
+#### code. 
+
+Includes the **dataset**, **R script** file and **R functions** to replicate the practical examples.
    
 ---
 
